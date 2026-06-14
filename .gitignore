@@ -1,0 +1,10 @@
+*.log
+*.tmp
+*.bak
+*.old
+state.json
+config.json
+runtime.log
+temp.txt
+.DS_Store
+Thumbs.db
